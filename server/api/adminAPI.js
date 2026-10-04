@@ -46,17 +46,6 @@ router.get("/:table", validateTable, async (req, res) => {
   }
 });
 
-router.post("/:table", validateTable, async (req, res) => {
-  try {
-    const { data, error } = await supabaseUpsert(req.params.table, req.body);
-    if (error) throw error;
-    clearCache();
-    res.json(data);
-  } catch (err) {
-    res.status(500).json({ error: err.message });
-  }
-});
-
 router.put("/:table/:id", validateTable, async (req, res) => {
   try {
     const { data, error } = await supabaseUpdate(req.params.table, req.params.id, req.body);
@@ -108,6 +97,17 @@ router.post("/upload", upload.single("file"), async (req, res) => {
 
     const publicUrl = `${process.env.SUPABASE_URL}/storage/v1/object/public/media/${storagePath}`;
     res.json({ url: publicUrl });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.post("/:table", validateTable, async (req, res) => {
+  try {
+    const { data, error } = await supabaseUpsert(req.params.table, req.body);
+    if (error) throw error;
+    clearCache();
+    res.json(data);
   } catch (err) {
     res.status(500).json({ error: err.message });
   }
