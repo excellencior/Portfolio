@@ -21,6 +21,10 @@ const PaperItem = ({ paper }) => {
 			: paper.id === "biobert-ddxplus"
 				? "Machine Learning Lab, BUET"
 		: paper.venue;
+	// Poster selected for digital display at BEAR Summit & Bangladesh National Semiconductor Symposium 2025
+	const posterLink = paper.id === "dengue-aerial-orthophoto"
+		? "/posters/bear-summit-2025-dengue-poster.pdf"
+		: null;
 	const statusLabel = paper.id === "biobert-ddxplus"
 		? null
 		: /^work in progress$/i.test(paper.status || "") ? "WiP" : paper.status;
@@ -56,6 +60,11 @@ const PaperItem = ({ paper }) => {
 				{paper.link_code && (
 					<a href={paper.link_code} target="_blank" rel="noopener noreferrer">
 						[Code]
+					</a>
+				)}
+				{posterLink && (
+					<a href={posterLink} target="_blank" rel="noopener noreferrer" title="BEAR Summit & Bangladesh National Semiconductor Symposium 2025">
+						[Poster]
 					</a>
 				)}
 				{paper.link_project && paper.id !== "dengue-aerial-orthophoto" && (
