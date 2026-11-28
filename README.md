@@ -2,7 +2,7 @@
 
 This is my personal space for research, software projects, photography, and the work behind them. I built the site as a small publishing system: content can evolve through a private editor, while the public experience stays fast and easy to explore.
 
-![Illustrated architecture of the portfolio, from visitors and the private editor through the application backend to its content and media services](docs/architecture.svg)
+![Portfolio architecture: the public site and admin editor call Express routes, which use Cloudinary, Gmail, Supabase, and Google Identity](docs/architecture.svg)
 
 ## The architecture behind the experience
 
