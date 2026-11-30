@@ -116,7 +116,7 @@ const Research = () => {
 			<h2>Research</h2>
 
 			<p>
-				My primary research spans <b>Small Language Models (SLMs)</b>, investigating compounding context utilization and attention degradation modes in long-horizon reasoning, as well as <b>Computer Vision & Remote Sensing</b> for public health urban monitoring.
+				My main interest is <b>machine learning for systems</b>, especially safety-critical systems and the design of better ML architectures. I also study how small models keep track of state over long-horizon tasks, and where nondeterminism enters a system.
 			</p>
 
 			<h3>Publications / Preprints</h3>
