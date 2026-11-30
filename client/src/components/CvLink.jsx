@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Dialog, IconButton, Tooltip } from "@mui/material";
 import CloseIcon from "@mui/icons-material/Close";
-import DownloadIcon from "@mui/icons-material/Download";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 
 const CV_URL = "/cv.pdf";
@@ -33,10 +32,6 @@ const CvLink = ({ children, className }) => {
 				<div className="cv-modal-bar">
 					<span id="cv-modal-title" className="cv-modal-title">Curriculum Vitae</span>
 					<div className="cv-modal-actions">
-						<a className="cv-modal-download" href={CV_URL} download={CV_FILENAME}>
-							<DownloadIcon sx={{ fontSize: 18 }} />
-							<span>Download</span>
-						</a>
 						<Tooltip title="Open in new tab">
 							<IconButton size="small" component="a" href={CV_URL} target="_blank" rel="noopener noreferrer" aria-label="Open CV in new tab">
 								<OpenInNewIcon fontSize="small" />

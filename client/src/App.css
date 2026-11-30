@@ -671,24 +671,6 @@ table.bordered tr:nth-child(even) td {
 	gap: 0.25rem;
 }
 
-.cv-modal-download {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.35rem;
-	padding: 0.3rem 0.75rem;
-	margin-right: 0.25rem;
-	border-radius: var(--radius);
-	background: var(--primary-color);
-	color: #fff !important;
-	font-size: 0.88rem;
-	font-weight: 600;
-	text-decoration: none;
-}
-
-.cv-modal-download:hover {
-	background: var(--primary-hover);
-}
-
 .cv-modal-viewer {
 	flex: 1;
 	width: 100%;
