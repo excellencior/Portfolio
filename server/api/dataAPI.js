@@ -48,11 +48,15 @@ const cachedQuery = async (key, queryFn, req, res) => {
 	}
 };
 
+// Publications kept in the database but not shown on the public site.
+// Remove an id from this list to show it again.
+const HIDDEN_PUBLICATION_IDS = new Set(["codex-agent-nondeterminism"]);
+
 router.get("/publications", (req, res) => {
 	cachedQuery("publications", async () => {
 		const { data, error } = await supabaseGet("publications", { select: "*", order: "sort_order.asc" });
 		if (error) throw error;
-		return data;
+		return data.filter((p) => !HIDDEN_PUBLICATION_IDS.has(p.id));
 	}, req, res);
 });
 
