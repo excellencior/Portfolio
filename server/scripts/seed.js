@@ -65,7 +65,7 @@ const publications = [
 	},
 	{
 		id: "codex-agent-nondeterminism",
-		title: "Tracing Nondeterminism in Coding Agents: An Empirical Study of openai/codex",
+		title: "Mining Nondeterminism in Software Systems",
 		authors: [
 			{ name: "Apurbo Banik Turjo", isSelf: true },
 			{ name: "Dr. Shanto Rahman", isSelf: false }
