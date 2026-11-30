@@ -91,7 +91,9 @@ const PaperItem = ({ paper }) => {
 					)}
 				</div>
 				{paper.image_url ? (
-					<img className="pub-image" src={paper.image_url} alt={`${title} preview`} loading="lazy" />
+					<a className="pub-image-link" href={paper.image_url} target="_blank" rel="noopener noreferrer" title="Open full-size figure">
+						<img className="pub-image" src={paper.image_url} alt={`${title} figure`} loading="lazy" />
+					</a>
 				) : (
 					<div className="pub-image pub-image-placeholder" aria-hidden="true" />
 				)}

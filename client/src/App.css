@@ -631,6 +631,82 @@ table.bordered tr:nth-child(even) td {
 	border-style: dashed;
 }
 
+.pub-image-link {
+	display: block;
+	cursor: zoom-in;
+}
+
+.pub-image-link:hover .pub-image {
+	border-color: var(--primary-color);
+}
+
+/* CV modal (browser-native PDF viewer) */
+.cv-modal {
+	width: min(92vw, 900px);
+	height: min(92vh, 1100px);
+	margin: 16px !important;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+
+.cv-modal-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding: 0.5rem 0.75rem 0.5rem 1rem;
+	border-bottom: 1px solid var(--border-color);
+	background: var(--card-bg);
+}
+
+.cv-modal-title {
+	font-weight: 600;
+	color: var(--text-color);
+}
+
+.cv-modal-actions {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.cv-modal-download {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	padding: 0.3rem 0.75rem;
+	margin-right: 0.25rem;
+	border-radius: var(--radius);
+	background: var(--primary-color);
+	color: #fff !important;
+	font-size: 0.88rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.cv-modal-download:hover {
+	background: var(--primary-hover);
+}
+
+.cv-modal-viewer {
+	flex: 1;
+	width: 100%;
+	border: 0;
+	background: #525659;
+}
+
+.cv-modal-fallback {
+	padding: 2rem 1.25rem;
+	text-align: center;
+	color: #fff;
+}
+
+.cv-modal-fallback a {
+	color: #fff;
+	text-decoration: underline;
+}
+
 .project-item:last-child {
 	border-bottom: none;
 	padding-bottom: 0;

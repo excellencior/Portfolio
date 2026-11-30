@@ -57,7 +57,7 @@ const Mail = () => {
 				setFormData({ name: "", email: "", message: "" });
 			})
 			.catch(() => {
-				showAlert("Error sending message. Please email directly to turjob44@gmail.com");
+				showAlert("Error sending message. Please email directly to turjob44 [AT] gmail [DOT] com");
 			});
 	};
 

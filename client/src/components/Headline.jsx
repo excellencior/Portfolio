@@ -5,6 +5,7 @@ import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import CheckIcon from "@mui/icons-material/Check";
 import DescriptionIcon from "@mui/icons-material/Description";
 import { Tooltip } from "@mui/material";
+import CvLink from "./CvLink";
 
 const Headline = () => {
 	const [copied, setCopied] = useState(false);
@@ -29,10 +30,10 @@ const Headline = () => {
 
 			<div className="headline-links">
 				<div className="headline-links-row">
-					<Tooltip title={copied ? "Email Copied!" : "Click to copy email: turjob44@gmail.com"}>
+					<Tooltip title={copied ? "Email Copied!" : "Click to copy email"}>
 						<button type="button" onClick={handleCopyEmail}>
 							{copied ? <CheckIcon sx={{ fontSize: 14, color: "green" }} /> : <EmailIcon sx={{ fontSize: 14 }} />}
-							<span className="email-text-full">turjob44@gmail.com</span>
+							<span className="email-text-full">turjob44 [AT] gmail [DOT] com</span>
 							<span className="email-text-short">Email</span>
 						</button>
 					</Tooltip>
@@ -47,10 +48,10 @@ const Headline = () => {
 						<span>LinkedIn</span>
 					</a>
 					<span className="link-dot">•</span>
-					<a href="/cv.pdf" download="Apurbo_Banik_Turjo_CV.pdf">
+					<CvLink>
 						<DescriptionIcon sx={{ fontSize: 14 }} />
 						<span>CV</span>
-					</a>
+					</CvLink>
 				</div>
 			</div>
 		</header>

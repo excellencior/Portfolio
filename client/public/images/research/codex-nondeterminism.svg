@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>Mining nondeterminism in openai/codex: keyword scan, criteria tiers, SZZ tracing, and delay-injection test runs</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#ffffff"/>
+
+  <text x="40" y="58" font-size="34" font-weight="700" fill="#24292f">Mining nondeterminism in Codex</text>
+
+  <path d="M 40 96 L 380 96 L 355 186 L 65 186 Z" fill="#24292f"/>
+  <text x="210" y="138" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">7,550 PRs</text>
+  <text x="210" y="170" font-size="20" fill="#d0d7de" text-anchor="middle">keyword scan of diffs</text>
+
+  <path d="M 65 196 L 355 196 L 330 286 L 90 286 Z" fill="#57606a"/>
+  <text x="210" y="238" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">1,206 strong</text>
+  <text x="210" y="270" font-size="20" fill="#eaeef2" text-anchor="middle">6 agent-action criteria</text>
+
+  <path d="M 90 296 L 330 296 L 305 386 L 115 386 Z" fill="#8b0000"/>
+  <text x="210" y="338" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">fix → introducer</text>
+  <text x="210" y="370" font-size="20" fill="#fbeaea" text-anchor="middle">SZZ blame</text>
+
+  <path d="M 340 341 L 412 300" stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+  <text x="420" y="118" font-size="25" font-weight="700" fill="#24292f">Confirm by re-running tests</text>
+  <text x="420" y="146" font-size="20" fill="#57606a">race reproduced in Docker</text>
+
+  <text x="420" y="190" font-size="21" fill="#24292f">no delay, old code</text>
+  <rect x="420" y="200" width="340" height="34" rx="4" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text x="750" y="225" font-size="21" font-weight="700" fill="#57606a" text-anchor="end">0 / 700 fail</text>
+
+  <text x="420" y="270" font-size="21" fill="#24292f">+40 ms delay, old code</text>
+  <rect x="420" y="280" width="340" height="34" rx="4" fill="#8b0000"/>
+  <text x="750" y="305" font-size="21" font-weight="700" fill="#ffffff" text-anchor="end">60 / 60 fail</text>
+
+  <text x="420" y="350" font-size="21" fill="#24292f">+40 ms delay, fixed code</text>
+  <rect x="420" y="360" width="340" height="34" rx="4" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text x="750" y="385" font-size="21" font-weight="700" fill="#57606a" text-anchor="end">0 / 60 fail</text>
+
+  <line x1="40" y1="414" x2="760" y2="414" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="40" y="440" width="97" height="40" rx="20" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/><text x="88.5" y="467" font-size="21" fill="#24292f" text-anchor="middle">clocks</text>
+  <rect x="147" y="440" width="143" height="40" rx="20" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/><text x="218.5" y="467" font-size="21" fill="#24292f" text-anchor="middle">randomness</text>
+  <rect x="300" y="440" width="143" height="40" rx="20" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/><text x="371.5" y="467" font-size="21" fill="#24292f" text-anchor="middle">hash order</text>
+  <rect x="453" y="440" width="178" height="40" rx="20" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/><text x="542.0" y="467" font-size="21" fill="#24292f" text-anchor="middle">thread timing</text>
+
+  <rect x="40" y="508" width="720" height="62" rx="10" fill="none" stroke="#8b0000" stroke-width="3" stroke-dasharray="10 7"/>
+  <text x="400" y="547" font-size="24" fill="#8b0000" text-anchor="middle"><tspan font-weight="700">Next:</tspan> LLM agents label each PR</text>
+</svg>

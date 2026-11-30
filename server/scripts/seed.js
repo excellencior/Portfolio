@@ -25,7 +25,7 @@ const publications = [
 		status_class: "in-progress",
 		selected: true,
 		category: "Natural Language Processing and Small Language Models",
-		image_url: "/images/machine-learning.jpg",
+		image_url: "/images/research/slm-state-tracking.svg",
 		abstract: "As Small Language Models (<= 7B parameters) become pervasive for local deployment and edge assistants, their ability to sustain coherent reasoning over compounding context horizons degrades sharply. This study investigates the manifestation of Lost-in-the-Middle, recency bias, and depth ceilings in SLMs during multi-turn long-horizon interactions, evaluating whether structured cueing mechanisms can improve sustained reasoning.",
 		highlights: [
 			"Benchmarking 1B-7B parameter SLMs on compound multi-turn retrieval and reasoning",
@@ -53,7 +53,7 @@ const publications = [
 		status_class: "under-review",
 		selected: true,
 		category: "Computer Vision and Remote Sensing",
-		image_url: "/images/orthophoto_r83_preview.png",
+		image_url: "/images/research/dengue-two-stage.svg",
 		abstract: "Background: Early detection of dengue breeding sites is crucial for controlling outbreaks in dense urban landscapes. However, unplanned development and poorly managed waste disposal practices not only render manual building inspections for breeding interventions highly labor-intensive (neither scalable nor cost-effective), but also affect the accuracy of existing aerial imaging based detection techniques. This paper presents a novel method for autonomously detecting dengue breeding objects on building rooftops from remote sensing with state-of-the-art deep learning models to identify potential geo-location targets for scalable manual building inspections with high detection accuracy and reduced costs. It deploys statistical, image processing, and machine learning countermeasures to effectively address the low accuracy of object detection and building segmentation models due to the adverse impact of imperfections in geometrically corrected aerial images and indistinguishable building boundaries in unplanned urban development. Methods: A novel two-stage process is proposed to classify risky building segments by decoupling object detection from building segmentation. In the first stage, two separate deep learning models are trained for independently detecting dengue breeding objects and segmenting individual buildings. In the second stage, their outputs are fused with spatial containment analysis to identify risky building segments. A distance-based search strategy is then employed around the geo-centers of these risky segments to guide scalable manual building inspections. Results: Manual building inspections guided by the two-stage process are superior in both precision and cost-effectiveness to those guided by an alternative one-stage process, where a single model is trained to perform detection and classification jointly. When trained and tested with orthophotos from two dengue-prone districts in Dhaka, one of the largest and most densely populated cities in the world, the proposed two-stage process has achieved a balanced accuracy of 83.6% in identifying risky buildings, with a 35% reduction in labor costs for manual inspections. In contrast, the one-stage process has achieved a balanced accuracy of only 69.5%. Conclusions: The proposed two-stage process enables scalable and cost-effective manual building inspections for dengue breeding interventions in urban landscapes, offering a practical tool for public health authorities to improve early detection and intervention.",
 		highlights: [
 			"Two-stage pipeline: Building footprint segmentation + Micro breeding object detection + OBB spatial merging",
@@ -77,7 +77,7 @@ const publications = [
 		status_class: "in-progress",
 		selected: true,
 		category: "Software Engineering and AI Agents",
-		image_url: null,
+		image_url: "/images/research/codex-nondeterminism.svg",
 		abstract: "Coding agents act on timing-sensitive code: parallel tool calls, streamed model responses, subagent messages, shell processes, and interrupts. This study mines two years of pull requests in openai/codex for code that can make agent behavior differ across runs or machines. Candidate PRs are found with a research-grounded keyword scan, classified against agent-action criteria (decisions, tool invocations, subagents, execution, model communication, cancellation), and fix PRs are traced back to the changes that introduced the problem with SZZ. Suspected fixes are then checked by running their tests repeatedly before and after the fix, with delay injection, and LLM agents are evaluated as reviewers of each PR.",
 		highlights: [
 			"Keyword scan grounded in flaky-test and CWE root-cause categories",

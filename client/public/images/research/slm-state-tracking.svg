@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>Who keeps the task state? Small language models on multi-turn BFS and DFS</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#ffffff"/>
+
+  <text x="40" y="58" font-size="34" font-weight="700" fill="#24292f">Who keeps the task state?</text>
+
+  <!-- Graph revealed one step at a time -->
+  <g stroke-width="3">
+    <line x1="90" y1="140" x2="60" y2="230" stroke="#24292f"/>
+    <line x1="90" y1="140" x2="170" y2="160" stroke="#24292f"/>
+    <line x1="60" y1="230" x2="130" y2="300" stroke="#8c959f" stroke-dasharray="7 6"/>
+    <line x1="170" y1="160" x2="200" y2="250" stroke="#8c959f" stroke-dasharray="7 6"/>
+    <line x1="170" y1="160" x2="250" y2="130" stroke="#8c959f" stroke-dasharray="7 6"/>
+  </g>
+  <circle cx="90" cy="140" r="22" fill="#8b0000"/>
+  <circle cx="60" cy="230" r="22" fill="#ffffff" stroke="#8b0000" stroke-width="4"/>
+  <circle cx="170" cy="160" r="22" fill="#ffffff" stroke="#8b0000" stroke-width="4"/>
+  <circle cx="130" cy="300" r="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="200" cy="250" r="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="250" cy="130" r="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="40" y="365" font-size="24" fill="#57606a">graph revealed per turn</text>
+
+  <!-- SLM -->
+  <rect x="318" y="160" width="164" height="110" rx="10" fill="#24292f"/>
+  <text x="400" y="218" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">SLM</text>
+  <text x="400" y="252" font-size="22" fill="#d0d7de" text-anchor="middle">1.7B – 4B</text>
+
+  <path d="M 268 190 L 312 190" stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <path d="M 312 240 L 268 240" stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <text x="290" y="296" font-size="20" fill="#57606a" text-anchor="middle">next node</text>
+
+  <!-- State keepers -->
+  <rect x="538" y="104" width="232" height="104" rx="10" fill="#fbeaea" stroke="#8b0000" stroke-width="3"/>
+  <text x="654" y="146" font-size="25" font-weight="700" fill="#8b0000" text-anchor="middle">Environment</text>
+  <text x="654" y="180" font-size="22" fill="#24292f" text-anchor="middle">reminder: queue/stack</text>
+
+  <rect x="538" y="232" width="232" height="104" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="3"/>
+  <text x="654" y="274" font-size="25" font-weight="700" fill="#24292f" text-anchor="middle">Model</text>
+  <text x="654" y="308" font-size="22" fill="#24292f" text-anchor="middle">writes own memory</text>
+
+  <path d="M 532 160 L 490 196" stroke="#8b0000" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <path d="M 490 236 L 532 270" stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <text x="654" y="368" font-size="20" fill="#57606a" text-anchor="middle">± earlier dialogue kept</text>
+
+  <!-- Results -->
+  <line x1="40" y1="398" x2="760" y2="398" stroke="#d0d7de" stroke-width="2"/>
+  <text x="40" y="434" font-size="24" font-weight="700" fill="#24292f">Completion when the queue/stack is supplied</text>
+
+  <text x="40" y="482" font-size="26" font-weight="700" fill="#24292f">BFS</text>
+  <rect x="120" y="458" width="135" height="16" fill="#8c959f"/>
+  <rect x="120" y="478" width="483" height="16" fill="#8b0000"/>
+  <text x="263" y="473" font-size="20" fill="#57606a">24.5%</text>
+  <text x="611" y="494" font-size="22" font-weight="700" fill="#8b0000">87.8%</text>
+
+  <text x="40" y="542" font-size="26" font-weight="700" fill="#24292f">DFS</text>
+  <rect x="120" y="518" width="258" height="16" fill="#8c959f"/>
+  <rect x="120" y="538" width="436" height="16" fill="#8b0000"/>
+  <text x="386" y="533" font-size="20" fill="#57606a">46.9%</text>
+  <text x="564" y="554" font-size="22" font-weight="700" fill="#8b0000">79.2%</text>
+
+  <text x="40" y="588" font-size="19" fill="#57606a">96,000 episodes · 4 SLMs · AQA-Bench   <tspan fill="#8c959f">■</tspan> without   <tspan fill="#8b0000">■</tspan> with</text>
+</svg>

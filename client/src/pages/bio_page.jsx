@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
+import CvLink from "../components/CvLink";
 
 const Bio = () => {
 	const [bio, setBio] = useState(null);
@@ -59,7 +60,7 @@ const Bio = () => {
 				<h3>Profiles & Correspondence</h3>
 				<ul style={{ margin: "0.5rem 0 1rem", paddingLeft: "1.5rem" }}>
 					<li>
-						<b>Email:</b> <a href="mailto:turjob44@gmail.com">turjob44@gmail.com</a>
+						<b>Email:</b> <a href="mailto:turjob44@gmail.com">turjob44 [AT] gmail [DOT] com</a>
 					</li>
 					<li>
 						<b>GitHub:</b> <a href="https://github.com/excellencior" target="_blank" rel="noopener noreferrer">github.com/excellencior</a>
@@ -68,7 +69,7 @@ const Bio = () => {
 						<b>LinkedIn:</b> <a href="https://www.linkedin.com/in/apurbo-banik-turjo-86b5b3328" target="_blank" rel="noopener noreferrer">linkedin.com/in/apurbo-banik-turjo-86b5b3328</a>
 					</li>
 					<li>
-						<b>Resume / CV:</b> <a href="/cv.pdf" download="Apurbo_Banik_Turjo_CV.pdf">Download PDF</a>
+						<b>Resume / CV:</b> <CvLink>View PDF</CvLink>
 					</li>
 				</ul>
 			</div>
