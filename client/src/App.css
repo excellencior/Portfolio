@@ -194,6 +194,7 @@ body {
 	cursor: pointer;
 	font-family: inherit;
 	font-size: inherit;
+	line-height: 1.4;
 }
 
 #headline .headline-links a:hover,
@@ -212,7 +213,7 @@ body {
 .mobile-hamburger-btn {
 	position: fixed !important;
 	top: 0.3rem !important;
-	left: calc(100vw - 0.3rem - 44px) !important;
+	left: calc(100% - 0.3rem - 44px) !important;
 	right: auto !important;
 	z-index: 2100 !important;
 	width: 44px;
@@ -244,7 +245,7 @@ body {
 /* Scrolled: morph into full-width name bar */
 .mobile-hamburger-btn.scrolled {
 	left: 0.3rem !important;
-	width: calc(100vw - 0.6rem) !important;
+	width: calc(100% - 0.6rem) !important;
 	justify-content: space-between;
 	padding: 0 1rem !important;
 	gap: 0.75rem;
@@ -1187,8 +1188,9 @@ footer {
 		padding-right: 3.2rem;
 	}
 
-	#headline .headline-links {
-		align-items: flex-start;
+	/* Keep the quote clear of the floating menu button */
+	#headline .headline-quote {
+		padding-right: 3.2rem;
 	}
 
 	#content {
