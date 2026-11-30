@@ -28,16 +28,16 @@ const Projects = () => {
 							<p className="project-tech">
 								<b>Tech Stack:</b> {project.tags?.join(", ")} {project.date && `(${project.date})`}
 							</p>
-							<nav className="pub-links">
-								{project.repo_link ? (
-									<a href={project.repo_link} target="_blank" rel="noopener noreferrer">[Source Code / GitHub]</a>
-								) : (
-									<span style={{ color: "#777", fontSize: "0.85rem" }}>[Repo: Institutional / Under Review]</span>
-								)}
-								{project.deployed_at && (
-									<a href={`https://${project.deployed_at.replace(/^https?:\/\//, "")}`} target="_blank" rel="noopener noreferrer">[Live Demo / Website]</a>
-								)}
-							</nav>
+							{(project.repo_link || project.deployed_at) && (
+								<nav className="pub-links">
+									{project.repo_link && (
+										<a href={project.repo_link} target="_blank" rel="noopener noreferrer">[Source Code / GitHub]</a>
+									)}
+									{project.deployed_at && (
+										<a href={`https://${project.deployed_at.replace(/^https?:\/\//, "")}`} target="_blank" rel="noopener noreferrer">[Live Demo / Website]</a>
+									)}
+								</nav>
+							)}
 						</div>
 						{project.image_url && (
 							<img
