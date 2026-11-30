@@ -553,15 +553,8 @@ table.bordered tr:nth-child(even) td {
 	font-weight: 600;
 	padding: 0.15rem 0.55rem;
 	border-radius: 12px;
-	text-transform: uppercase;
-	letter-spacing: 0.03em;
 	margin-left: 0.5rem;
 	vertical-align: middle;
-}
-
-.status-pill-compact {
-	font-size: 0.68rem;
-	padding: 0.08rem 0.4rem;
 }
 
 .status-pill.under-review,
@@ -610,6 +603,32 @@ table.bordered tr:nth-child(even) td {
 	background: var(--card-bg);
 	border: 1px solid var(--border-color);
 	border-radius: var(--radius);
+}
+
+/* Research entries: text on the left, image on the right (mirrors .project-item) */
+.pub-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(180px, 28%);
+	gap: 1.25rem;
+	align-items: start;
+}
+
+.pub-copy {
+	min-width: 0;
+}
+
+.pub-image {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: contain;
+	background: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius);
+}
+
+.pub-image-placeholder {
+	border-style: dashed;
 }
 
 .project-item:last-child {
@@ -1174,6 +1193,19 @@ footer {
 
 	.project-image {
 		width: min(100%, 360px);
+	}
+
+	.pub-row {
+		grid-template-columns: 1fr;
+		gap: 0.8rem;
+	}
+
+	.pub-image {
+		width: min(100%, 360px);
+	}
+
+	.pub-image-placeholder {
+		display: none;
 	}
 
 	.project-description {

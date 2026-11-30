@@ -21,7 +21,7 @@ const publications = [
 		venue: "Independent Diagnostic Study",
 		venue_details: "Independent Research and Diagnostic Evaluation",
 		year: "2026",
-		status: "WiP",
+		status: "Ready to Submit",
 		status_class: "in-progress",
 		selected: true,
 		category: "Natural Language Processing and Small Language Models",
@@ -41,7 +41,10 @@ const publications = [
 		authors: [
 			{ name: "Apurbo Banik Turjo", isSelf: true },
 			{ name: "Sushmita Paul", isSelf: false },
-			{ name: "Dr. Anindya Iqbal", isSelf: false }
+			{ name: "Mashiat Mustaq", isSelf: false },
+			{ name: "Dr. Anindya Iqbal", isSelf: false },
+			{ name: "Dr. Sohel Rahman", isSelf: false },
+			{ name: "Dr. Manzur Murshed", isSelf: false }
 		],
 		venue: "B.Sc. Undergraduate Thesis, Department of CSE, BUET",
 		venue_details: "Department of Computer Science and Engineering, Bangladesh University of Engineering and Technology (BUET)",
@@ -59,6 +62,31 @@ const publications = [
 		],
 		tags: ["Computer Vision", "Remote Sensing", "YOLOv11", "SegGPT", "OBB Merging", "Urban Health AI"],
 		sort_order: 2,
+	},
+	{
+		id: "codex-agent-nondeterminism",
+		title: "Tracing Nondeterminism in Coding Agents: An Empirical Study of openai/codex",
+		authors: [
+			{ name: "Apurbo Banik Turjo", isSelf: true },
+			{ name: "Dr. Shanto Rahman", isSelf: false }
+		],
+		venue: "Ongoing Research",
+		venue_details: "Ongoing Research",
+		year: "2026",
+		status: "Work in progress",
+		status_class: "in-progress",
+		selected: true,
+		category: "Software Engineering and AI Agents",
+		image_url: null,
+		abstract: "Coding agents act on timing-sensitive code: parallel tool calls, streamed model responses, subagent messages, shell processes, and interrupts. This study mines two years of pull requests in openai/codex for code that can make agent behavior differ across runs or machines. Candidate PRs are found with a research-grounded keyword scan, classified against agent-action criteria (decisions, tool invocations, subagents, execution, model communication, cancellation), and fix PRs are traced back to the changes that introduced the problem with SZZ. Suspected fixes are then checked by running their tests repeatedly before and after the fix, with delay injection, and LLM agents are evaluated as reviewers of each PR.",
+		highlights: [
+			"Keyword scan grounded in flaky-test and CWE root-cause categories",
+			"Evidence-tiered classification of PRs against agent-action criteria",
+			"SZZ tracing from fix PRs to the PRs that introduced the nondeterminism",
+			"Repeated test runs and delay injection to confirm fixes"
+		],
+		tags: ["Coding Agents", "Nondeterminism", "Flaky Tests", "Mining Software Repositories", "SZZ"],
+		sort_order: 3,
 	},
 	{
 		id: "biobert-ddxplus",
@@ -79,7 +107,7 @@ const publications = [
 		],
 		tags: ["BioBERT", "Healthcare AI", "Clinical NLP", "Fine-Tuning", "Probabilistic Diagnosis"],
 		link_code: "https://github.com/excellencior/ML-Project---bioBERT",
-		sort_order: 3,
+		sort_order: 4,
 	}
 ];
 
