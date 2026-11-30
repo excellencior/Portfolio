@@ -36,9 +36,7 @@ const PaperItem = ({ paper }) => {
 					<div className="pub-title">
 						{title}
 						{statusLabel && (
-							<span className={`status-pill ${paper.status_class || "in-progress"}`}>
-								{statusLabel}
-							</span>
+							<span className="pub-status"> [{statusLabel}]</span>
 						)}
 					</div>
 					<div className="pub-authors">

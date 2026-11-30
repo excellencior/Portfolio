@@ -548,27 +548,9 @@ table.bordered tr:nth-child(even) td {
 	margin-bottom: 0.5rem;
 }
 
-.status-pill {
-	display: inline-block;
-	font-size: 0.75rem;
-	font-weight: 600;
-	padding: 0.15rem 0.55rem;
-	border-radius: 12px;
-	margin-left: 0.5rem;
-	vertical-align: middle;
-}
-
-.status-pill.under-review,
-.status-pill.in-progress {
-	background-color: #f0f0f0;
-	color: #333;
-	border: 1px solid #ccc;
-}
-
-.status-pill.completed {
-	background-color: var(--primary-color);
-	color: #fff;
-	border: 1px solid var(--primary-color);
+.pub-status {
+	font-weight: 400;
+	color: var(--text-light);
 }
 
 /* Projects List */
