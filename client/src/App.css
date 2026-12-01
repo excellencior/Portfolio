@@ -1022,6 +1022,12 @@ footer {
 		justify-content: flex-end;
 	}
 
+	/* Email on its own row, the profile links side by side below it */
+	#headline .headline-links-row > :first-child {
+		grid-column: 1 / -1;
+		justify-self: end;
+	}
+
 	#headline .link-dot {
 		display: none !important;
 	}
