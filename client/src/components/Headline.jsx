@@ -3,9 +3,7 @@ import EmailIcon from "@mui/icons-material/Email";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import CheckIcon from "@mui/icons-material/Check";
-import DescriptionIcon from "@mui/icons-material/Description";
 import { Tooltip } from "@mui/material";
-import CvLink from "./CvLink";
 
 const Headline = () => {
 	const [copied, setCopied] = useState(false);
@@ -47,11 +45,6 @@ const Headline = () => {
 						<LinkedInIcon sx={{ fontSize: 14, color: "#0A66C2" }} />
 						<span>LinkedIn</span>
 					</a>
-					<span className="link-dot">•</span>
-					<CvLink>
-						<DescriptionIcon sx={{ fontSize: 14 }} />
-						<span>CV</span>
-					</CvLink>
 				</div>
 			</div>
 		</header>
